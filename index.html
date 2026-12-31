@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeightWatch — Prove your validators actually validate</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111}h1{margin-bottom:4px}.tag{color:#555}a{color:#0b5fff}li{margin:6px 0}.box{background:#f4f6f8;border-radius:10px;padding:16px 20px;margin:20px 0}</style></head>
+<body>
+<h1>WeightWatch</h1>
+<p class="tag">Prove your validators actually validate.</p>
+<p>Forensic weight-copying &amp; collusion detector for Bittensor subnet owners. WeightWatch reads validator weight matrices straight from Finney (free, read-only), measures exact-duplicate groups, pairwise cosine similarity, lag against yesterday's consensus, and stake-weighted replication — then estimates with a Yuma what-if simulator how much dividend edge copying earns and which hyperparameter removes it.</p>
+<div class="box"><strong>Live evidence (Dec 2026):</strong> SN4 has a stable group of 9 validators with byte-identical weight vectors under commit-reveal; SN44's 3 effective validators are identical and never change; SN64's main group is byte-identical across 9 days of snapshots. Synthetic validation: F1 0.895, precision 0.953. Similarity evidence, not verdicts — every flag carries false-positive guards.</div>
+<h2>Live subnet reports</h2>
+<ul>
+<li><a href="examples/report-sn4.html">SN4 Targon</a> — 9-validator identical group under commit-reveal</li>
+<li><a href="examples/report-sn64.html">SN64 Chutes</a></li>
+<li><a href="examples/report-sn44.html">SN44 Score</a> — 3/3 identical</li>
+<li><a href="examples/report-sn8.html">SN8</a> · <a href="examples/report-sn19.html">SN19</a> · <a href="examples/report-sn1.html">SN1 (healthy control)</a></li>
+<li><a href="examples/lag-report.md">Lag &amp; duplicate-stability report</a> (42 snapshots)</li>
+</ul>
+<p>Source, CLI and method: <a href="https://github.com/CheynaX/weightwatch">github.com/CheynaX/weightwatch</a> · MIT · Built for the Bittensor Global Hackathon, Developer Tools &amp; Infrastructure track.</p>
+</body></html>
