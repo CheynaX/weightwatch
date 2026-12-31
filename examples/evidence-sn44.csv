@@ -1,0 +1,4 @@
+uid,hotkey,nnz,entropy_bits,effective_miners,max_cosine,nearest_uid,mean_cosine,jaccard_top10_nearest,exact_dup_group_size,replication_score,validator_trust,dividends,alpha_stake,last_update,last_update_age_blocks,evidence_score
+65,5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u,1,-0.0,1.0,1.0,184,1.0,1.0,3,1.0,65534,12402,436261479458511,8716079,1066230,0.7125
+124,5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m,1,-0.0,1.0,1.0,184,1.0,1.0,3,1.0,65534,125,2556760304,8763092,1019217,0.7125
+184,5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5,1,-0.0,1.0,1.0,124,1.0,1.0,3,1.0,65534,15934,127460500519158,9781981,328,0.7125

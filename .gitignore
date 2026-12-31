@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+snapshots/
+collector.log
+collector-state.json

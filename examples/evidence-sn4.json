@@ -1,0 +1,394 @@
+{
+ "netuid": 4,
+ "meta": {
+  "block": 9782309,
+  "fetched_at_wib": "2026-12-23 09:16:00 WIB",
+  "commit_reveal_enabled": true,
+  "tempo": 360
+ },
+ "analysis": {
+  "stake_weighted": true,
+  "permit_effective": 10,
+  "unique_vectors": 2,
+  "exact_duplicate_groups": [
+   [
+    6,
+    28,
+    31,
+    50,
+    57,
+    109,
+    146,
+    238,
+    247
+   ]
+  ],
+  "similarity_clusters_0999": [
+   [
+    6,
+    28,
+    31,
+    50,
+    57,
+    109,
+    146,
+    238,
+    247
+   ]
+  ],
+  "cosine_pairs": 45,
+  "cosine_median": 1.0,
+  "pairs_ge_0999": 36,
+  "validators": [
+   {
+    "uid": 6,
+    "hotkey": "5CAQAgXxoU3NPo1YG5VQKz4Ackh7goNx3TvPD9A6LoqA7FmJ",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 1993,
+    "alpha_stake": 64050995280193,
+    "last_update": 9782016,
+    "last_update_age_blocks": 293,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 28,
+    "hotkey": "5ERJLYPFSqWb7pv2NF64AnGjz5dL6DmJrsQ9WjiWy7ANrsJ8",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 32803,
+    "alpha_stake": 1236029764626661,
+    "last_update": 9782017,
+    "last_update_age_blocks": 292,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 31,
+    "hotkey": "5E4z3h9yVhmQyCFWNbY9BPpwhx4xFiPwq3eeqmBgVF6KULde",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 13563,
+    "alpha_stake": 39158660963628,
+    "last_update": 9782002,
+    "last_update_age_blocks": 307,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 50,
+    "hotkey": "5E7vw1mZoX7RSZBf2ExuwSZigvjEnTUM1TfVKqvXSGAKeYpb",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 3543,
+    "alpha_stake": 38429016103,
+    "last_update": 9782036,
+    "last_update_age_blocks": 273,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 57,
+    "hotkey": "5Dhpus393r5FxxtG5rEYzdSFp2hHu3hBcYr4Xq23mkXwaKo4",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 66,
+    "alpha_stake": 105529379,
+    "last_update": 9781991,
+    "last_update_age_blocks": 318,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 109,
+    "hotkey": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 75,
+    "alpha_stake": 31473602605585,
+    "last_update": 9782128,
+    "last_update_age_blocks": 181,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 146,
+    "hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 27,
+    "alpha_stake": 253082164132807,
+    "last_update": 9781989,
+    "last_update_age_blocks": 320,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 238,
+    "hotkey": "5CdBXrFknELV1B3FwPTzwA4Qc5hhne7WknsX2ZNfS6vGrgta",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 247,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 641,
+    "alpha_stake": 206113881774,
+    "last_update": 9782183,
+    "last_update_age_blocks": 126,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 247,
+    "hotkey": "5Ggasr6fQqKZXuovBTT44GvhuoFpxBsXGPY3AUtFr9mWxGTV",
+    "nnz": 4,
+    "entropy_bits": 1.169,
+    "effective_miners": 2.25,
+    "max_cosine": 1.0,
+    "nearest_uid": 238,
+    "mean_cosine": 0.998968,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 9,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 12818,
+    "alpha_stake": 29183715064654,
+    "last_update": 9782005,
+    "last_update_age_blocks": 304,
+    "evidence_score": 0.9
+   },
+   {
+    "uid": 93,
+    "hotkey": "5FP42FaJkAHgPSL7uzyHP91oV2QiTe4hgraZTezmqwgTkxmG",
+    "nnz": 3,
+    "entropy_bits": 0.902,
+    "effective_miners": 1.87,
+    "max_cosine": 0.99071,
+    "nearest_uid": 247,
+    "mean_cosine": 0.99071,
+    "jaccard_top10_nearest": 0.75,
+    "exact_dup_group_size": 1,
+    "replication_score": 0.99071,
+    "validator_trust": 60429,
+    "dividends": 0,
+    "alpha_stake": 3518717563837,
+    "last_update": 9676051,
+    "last_update_age_blocks": 106258,
+    "evidence_score": 0.5896
+   }
+  ]
+ },
+ "lag": {
+  "netuid": 4,
+  "snapshots_used": 28,
+  "validators": [
+   {
+    "uid": 6,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 0
+   },
+   {
+    "uid": 28,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 0
+   },
+   {
+    "uid": 31,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 50,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 57,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 109,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 146,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 238,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 247,
+    "transitions": 27,
+    "mean_lag_advantage": -1.6e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 1
+   },
+   {
+    "uid": 93,
+    "transitions": 27,
+    "mean_lag_advantage": -6.9e-05,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 0
+   }
+  ]
+ },
+ "yuma": [
+  {
+   "kappa": 0.3,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047627,
+   "advantage_ratio": 1.0079,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.3,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.05,
+   "copier_dividend_share": 0.047305,
+   "advantage_ratio": 1.0007,
+   "copier_cosine_to_consensus": 0.999934
+  },
+  {
+   "kappa": 0.3,
+   "copier_stake_share": 0.05,
+   "lagged": true,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047627,
+   "advantage_ratio": 1.0079,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.5,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047627,
+   "advantage_ratio": 1.0079,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.5,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.05,
+   "copier_dividend_share": 0.047305,
+   "advantage_ratio": 1.0007,
+   "copier_cosine_to_consensus": 0.999934
+  },
+  {
+   "kappa": 0.5,
+   "copier_stake_share": 0.05,
+   "lagged": true,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047627,
+   "advantage_ratio": 1.0079,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.7,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047627,
+   "advantage_ratio": 1.0079,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.7,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.05,
+   "copier_dividend_share": 0.047305,
+   "advantage_ratio": 1.0007,
+   "copier_cosine_to_consensus": 0.999934
+  },
+  {
+   "kappa": 0.7,
+   "copier_stake_share": 0.05,
+   "lagged": true,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047627,
+   "advantage_ratio": 1.0079,
+   "copier_cosine_to_consensus": 1.0
+  }
+ ]
+}

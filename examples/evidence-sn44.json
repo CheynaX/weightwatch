@@ -1,0 +1,200 @@
+{
+ "netuid": 44,
+ "meta": {
+  "block": 9782309,
+  "fetched_at_wib": "2026-12-23 09:16:00 WIB",
+  "commit_reveal_enabled": false,
+  "tempo": 360
+ },
+ "analysis": {
+  "stake_weighted": true,
+  "permit_effective": 3,
+  "unique_vectors": 1,
+  "exact_duplicate_groups": [
+   [
+    65,
+    124,
+    184
+   ]
+  ],
+  "similarity_clusters_0999": [
+   [
+    65,
+    124,
+    184
+   ]
+  ],
+  "cosine_pairs": 3,
+  "cosine_median": 1.0,
+  "pairs_ge_0999": 3,
+  "validators": [
+   {
+    "uid": 65,
+    "hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+    "nnz": 1,
+    "entropy_bits": -0.0,
+    "effective_miners": 1.0,
+    "max_cosine": 1.0,
+    "nearest_uid": 184,
+    "mean_cosine": 1.0,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 3,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 12402,
+    "alpha_stake": 436261479458511,
+    "last_update": 8716079,
+    "last_update_age_blocks": 1066230,
+    "evidence_score": 0.7125
+   },
+   {
+    "uid": 124,
+    "hotkey": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+    "nnz": 1,
+    "entropy_bits": -0.0,
+    "effective_miners": 1.0,
+    "max_cosine": 1.0,
+    "nearest_uid": 184,
+    "mean_cosine": 1.0,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 3,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 125,
+    "alpha_stake": 2556760304,
+    "last_update": 8763092,
+    "last_update_age_blocks": 1019217,
+    "evidence_score": 0.7125
+   },
+   {
+    "uid": 184,
+    "hotkey": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+    "nnz": 1,
+    "entropy_bits": -0.0,
+    "effective_miners": 1.0,
+    "max_cosine": 1.0,
+    "nearest_uid": 124,
+    "mean_cosine": 1.0,
+    "jaccard_top10_nearest": 1.0,
+    "exact_dup_group_size": 3,
+    "replication_score": 1.0,
+    "validator_trust": 65534,
+    "dividends": 15934,
+    "alpha_stake": 127460500519158,
+    "last_update": 9781981,
+    "last_update_age_blocks": 328,
+    "evidence_score": 0.7125
+   }
+  ]
+ },
+ "lag": {
+  "netuid": 44,
+  "snapshots_used": 28,
+  "validators": [
+   {
+    "uid": 65,
+    "transitions": 27,
+    "mean_lag_advantage": 0.0,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 0
+   },
+   {
+    "uid": 124,
+    "transitions": 27,
+    "mean_lag_advantage": 0.0,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 0
+   },
+   {
+    "uid": 184,
+    "transitions": 27,
+    "mean_lag_advantage": 0.0,
+    "positive_fraction": 0.0,
+    "exact_lag_copy_hits": 0
+   }
+  ]
+ },
+ "yuma": [
+  {
+   "kappa": 0.3,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047619,
+   "advantage_ratio": 1.0,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.3,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.05,
+   "copier_dividend_share": 0.046819,
+   "advantage_ratio": 0.9824,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.3,
+   "copier_stake_share": 0.05,
+   "lagged": true,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047619,
+   "advantage_ratio": 1.0,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.5,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047619,
+   "advantage_ratio": 1.0,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.5,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.05,
+   "copier_dividend_share": 0.046819,
+   "advantage_ratio": 0.9824,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.5,
+   "copier_stake_share": 0.05,
+   "lagged": true,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047619,
+   "advantage_ratio": 1.0,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.7,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047619,
+   "advantage_ratio": 1.0,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.7,
+   "copier_stake_share": 0.05,
+   "lagged": false,
+   "noise": 0.05,
+   "copier_dividend_share": 0.046819,
+   "advantage_ratio": 0.9824,
+   "copier_cosine_to_consensus": 1.0
+  },
+  {
+   "kappa": 0.7,
+   "copier_stake_share": 0.05,
+   "lagged": true,
+   "noise": 0.0,
+   "copier_dividend_share": 0.047619,
+   "advantage_ratio": 1.0,
+   "copier_cosine_to_consensus": 1.0
+  }
+ ]
+}
